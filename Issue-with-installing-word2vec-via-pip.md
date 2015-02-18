@@ -2,6 +2,8 @@ Hi Daniel,  I'm trying to install word2vec and I've tried the following:
 
 pip install -i https://pypi.binstar.org/pypi/simple word2vec
 
+Should also mention that I also have Anaconda installed and used conda to install gensim and tried various conda install commands but nothing seemed to work.  For example, tried:   conda install -c https://conda.binstar.org/pypi word2vec  and conda install -c https://pypi.binstar.org/pypi word2vec
+
 I end up with the following error at the end:
 "pip._vendor.requests.exceptions.HTTPError: 404 Client Error: NOT FOUND"  Would really appreciate if you could assist.  
 
